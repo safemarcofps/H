@@ -1,0 +1,42 @@
+{
+  "1538892816468549723": {
+    "panelChannelId": "1548467534003699762",
+    "requestChannelId": "1548467534003699762",
+    "roles": [
+      {
+        "id": "1538894678978470058",
+        "name": "llllllll"
+      },
+      {
+        "id": "1538894678978470058",
+        "name": "llllllll"
+      },
+      {
+        "id": "1538894678978470058",
+        "name": "llllllll"
+      }
+    ],
+    "categories": {
+      "Special Roles": [
+        {
+          "id": "1538894678978470058",
+          "name": "llllllll"
+        }
+      ],
+      "Power Roles": [
+        {
+          "id": "1538894678978470058",
+          "name": "llllllll"
+        }
+      ],
+      "Special Games Roles": [
+        {
+          "id": "1538894678978470058",
+          "name": "llllllll"
+        }
+      ],
+      "Remove Roles": []
+    },
+    "componentType": "selectmenu"
+  }
+}
